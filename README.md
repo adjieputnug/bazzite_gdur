@@ -38,3 +38,13 @@ To remove the desktop shortcut, `gdur` terminal alias, and the `gdu` Homebrew pa
 ```bash
 ./gdu-root-installer.sh --uninstall
 ```
+
+## Upstream Tools & Licenses
+
+This repository only provides an automated installer and configuration wrapper script. It does not bundle, modify, redistribute, or claim ownership of any upstream software.
+
+- **gdu (Go Disk Usage Analyzer)**: [https://github.com/dundee/gdu](https://github.com/dundee/gdu) — Licensed under the **MIT License**. Installed unmodified via Homebrew (`brew install gdu`).
+- **Homebrew**: [https://brew.sh](https://brew.sh) ([https://github.com/Homebrew/brew](https://github.com/Homebrew/brew)) — Licensed under the **BSD 2-Clause License**. Installed via the official Homebrew install script (`Homebrew/install`).
+
+All copyrights and trademarks belong to their respective authors and maintainers.
+
